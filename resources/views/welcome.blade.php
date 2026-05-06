@@ -452,7 +452,7 @@ License: https://keenthemes.com/metronic/tailwind/docs/getting-started/license
            <span class="kt-menu-bullet flex w-[6px] -start-[3px] rtl:start-0 relative before:absolute before:top-0 before:size-[6px] before:rounded-full rtl:before:translate-x-1/2 before:-translate-y-1/2 kt-menu-item-active:before:bg-primary kt-menu-item-hover:before:bg-primary">
            </span>
            <span class="kt-menu-title text-2sm font-normal me-1 text-foreground kt-menu-item-active:text-primary kt-menu-item-active:font-medium kt-menu-link-hover:!text-primary">
-            Account Home
+            Account Dashboard
            </span>
            <span class="kt-menu-arrow text-muted-foreground w-[20px] shrink-0 justify-end ms-1 me-[-10px]">
             <span class="inline-flex kt-menu-item-show:hidden">
@@ -467,7 +467,7 @@ License: https://keenthemes.com/metronic/tailwind/docs/getting-started/license
           </div>
           <div class="kt-menu-accordion gap-1 relative before:absolute before:start-[32px] ps-[22px] before:top-0 before:bottom-0 before:border-s before:border-border">
            <div class="kt-menu-item">
-            <a class="kt-menu-link border border-transparent items-center grow kt-menu-item-active:bg-accent/60 dark:menu-item-active:border-border kt-menu-item-active:rounded-lg hover:bg-accent/60 hover:rounded-lg gap-[5px] ps-[10px] pe-[10px] py-[8px]" href="html/demo1/account/home/get-started.html" tabindex="0">
+            <a class="kt-menu-link border border-transparent items-center grow kt-menu-item-active:bg-accent/60 dark:menu-item-active:border-border kt-menu-item-active:rounded-lg hover:bg-accent/60 hover:rounded-lg gap-[5px] ps-[10px] pe-[10px] py-[8px]" href="html/demo1/account/dashboard/get-started.html" tabindex="0">
              <span class="kt-menu-bullet flex w-[6px] -start-[3px] rtl:start-0 relative before:absolute before:top-0 before:size-[6px] before:rounded-full rtl:before:translate-x-1/2 before:-translate-y-1/2 kt-menu-item-active:before:bg-primary kt-menu-item-hover:before:bg-primary">
              </span>
              <span class="kt-menu-title text-2sm font-normal text-foreground kt-menu-item-active:text-primary kt-menu-item-active:font-semibold kt-menu-link-hover:!text-primary">
@@ -476,7 +476,7 @@ License: https://keenthemes.com/metronic/tailwind/docs/getting-started/license
             </a>
            </div>
            <div class="kt-menu-item">
-            <a class="kt-menu-link border border-transparent items-center grow kt-menu-item-active:bg-accent/60 dark:menu-item-active:border-border kt-menu-item-active:rounded-lg hover:bg-accent/60 hover:rounded-lg gap-[5px] ps-[10px] pe-[10px] py-[8px]" href="html/demo1/account/home/user-profile.html" tabindex="0">
+            <a class="kt-menu-link border border-transparent items-center grow kt-menu-item-active:bg-accent/60 dark:menu-item-active:border-border kt-menu-item-active:rounded-lg hover:bg-accent/60 hover:rounded-lg gap-[5px] ps-[10px] pe-[10px] py-[8px]" href="html/demo1/account/dashboard/user-profile.html" tabindex="0">
              <span class="kt-menu-bullet flex w-[6px] -start-[3px] rtl:start-0 relative before:absolute before:top-0 before:size-[6px] before:rounded-full rtl:before:translate-x-1/2 before:-translate-y-1/2 kt-menu-item-active:before:bg-primary kt-menu-item-hover:before:bg-primary">
              </span>
              <span class="kt-menu-title text-2sm font-normal text-foreground kt-menu-item-active:text-primary kt-menu-item-active:font-semibold kt-menu-link-hover:!text-primary">
@@ -485,7 +485,7 @@ License: https://keenthemes.com/metronic/tailwind/docs/getting-started/license
             </a>
            </div>
            <div class="kt-menu-item">
-            <a class="kt-menu-link border border-transparent items-center grow kt-menu-item-active:bg-accent/60 dark:menu-item-active:border-border kt-menu-item-active:rounded-lg hover:bg-accent/60 hover:rounded-lg gap-[5px] ps-[10px] pe-[10px] py-[8px]" href="html/demo1/account/home/company-profile.html" tabindex="0">
+            <a class="kt-menu-link border border-transparent items-center grow kt-menu-item-active:bg-accent/60 dark:menu-item-active:border-border kt-menu-item-active:rounded-lg hover:bg-accent/60 hover:rounded-lg gap-[5px] ps-[10px] pe-[10px] py-[8px]" href="html/demo1/account/dashboard/company-profile.html" tabindex="0">
              <span class="kt-menu-bullet flex w-[6px] -start-[3px] rtl:start-0 relative before:absolute before:top-0 before:size-[6px] before:rounded-full rtl:before:translate-x-1/2 before:-translate-y-1/2 kt-menu-item-active:before:bg-primary kt-menu-item-hover:before:bg-primary">
              </span>
              <span class="kt-menu-title text-2sm font-normal text-foreground kt-menu-item-active:text-primary kt-menu-item-active:font-semibold kt-menu-link-hover:!text-primary">
@@ -494,7 +494,7 @@ License: https://keenthemes.com/metronic/tailwind/docs/getting-started/license
             </a>
            </div>
            <div class="kt-menu-item">
-            <a class="kt-menu-link border border-transparent items-center grow kt-menu-item-active:bg-accent/60 dark:menu-item-active:border-border kt-menu-item-active:rounded-lg hover:bg-accent/60 hover:rounded-lg gap-[5px] ps-[10px] pe-[10px] py-[8px]" href="html/demo1/account/home/settings-sidebar.html" tabindex="0">
+            <a class="kt-menu-link border border-transparent items-center grow kt-menu-item-active:bg-accent/60 dark:menu-item-active:border-border kt-menu-item-active:rounded-lg hover:bg-accent/60 hover:rounded-lg gap-[5px] ps-[10px] pe-[10px] py-[8px]" href="html/demo1/account/dashboard/settings-sidebar.html" tabindex="0">
              <span class="kt-menu-bullet flex w-[6px] -start-[3px] rtl:start-0 relative before:absolute before:top-0 before:size-[6px] before:rounded-full rtl:before:translate-x-1/2 before:-translate-y-1/2 kt-menu-item-active:before:bg-primary kt-menu-item-hover:before:bg-primary">
              </span>
              <span class="kt-menu-title text-2sm font-normal text-foreground kt-menu-item-active:text-primary kt-menu-item-active:font-semibold kt-menu-link-hover:!text-primary">
@@ -503,7 +503,7 @@ License: https://keenthemes.com/metronic/tailwind/docs/getting-started/license
             </a>
            </div>
            <div class="kt-menu-item">
-            <a class="kt-menu-link border border-transparent items-center grow kt-menu-item-active:bg-accent/60 dark:menu-item-active:border-border kt-menu-item-active:rounded-lg hover:bg-accent/60 hover:rounded-lg gap-[5px] ps-[10px] pe-[10px] py-[8px]" href="html/demo1/account/home/settings-enterprise.html" tabindex="0">
+            <a class="kt-menu-link border border-transparent items-center grow kt-menu-item-active:bg-accent/60 dark:menu-item-active:border-border kt-menu-item-active:rounded-lg hover:bg-accent/60 hover:rounded-lg gap-[5px] ps-[10px] pe-[10px] py-[8px]" href="html/demo1/account/dashboard/settings-enterprise.html" tabindex="0">
              <span class="kt-menu-bullet flex w-[6px] -start-[3px] rtl:start-0 relative before:absolute before:top-0 before:size-[6px] before:rounded-full rtl:before:translate-x-1/2 before:-translate-y-1/2 kt-menu-item-active:before:bg-primary kt-menu-item-hover:before:bg-primary">
              </span>
              <span class="kt-menu-title text-2sm font-normal text-foreground kt-menu-item-active:text-primary kt-menu-item-active:font-semibold kt-menu-link-hover:!text-primary">
@@ -512,7 +512,7 @@ License: https://keenthemes.com/metronic/tailwind/docs/getting-started/license
             </a>
            </div>
            <div class="kt-menu-item">
-            <a class="kt-menu-link border border-transparent items-center grow kt-menu-item-active:bg-accent/60 dark:menu-item-active:border-border kt-menu-item-active:rounded-lg hover:bg-accent/60 hover:rounded-lg gap-[5px] ps-[10px] pe-[10px] py-[8px]" href="html/demo1/account/home/settings-plain.html" tabindex="0">
+            <a class="kt-menu-link border border-transparent items-center grow kt-menu-item-active:bg-accent/60 dark:menu-item-active:border-border kt-menu-item-active:rounded-lg hover:bg-accent/60 hover:rounded-lg gap-[5px] ps-[10px] pe-[10px] py-[8px]" href="html/demo1/account/dashboard/settings-plain.html" tabindex="0">
              <span class="kt-menu-bullet flex w-[6px] -start-[3px] rtl:start-0 relative before:absolute before:top-0 before:size-[6px] before:rounded-full rtl:before:translate-x-1/2 before:-translate-y-1/2 kt-menu-item-active:before:bg-primary kt-menu-item-hover:before:bg-primary">
              </span>
              <span class="kt-menu-title text-2sm font-normal text-foreground kt-menu-item-active:text-primary kt-menu-item-active:font-semibold kt-menu-link-hover:!text-primary">
@@ -521,7 +521,7 @@ License: https://keenthemes.com/metronic/tailwind/docs/getting-started/license
             </a>
            </div>
            <div class="kt-menu-item">
-            <a class="kt-menu-link border border-transparent items-center grow kt-menu-item-active:bg-accent/60 dark:menu-item-active:border-border kt-menu-item-active:rounded-lg hover:bg-accent/60 hover:rounded-lg gap-[5px] ps-[10px] pe-[10px] py-[8px]" href="html/demo1/account/home/settings-modal.html" tabindex="0">
+            <a class="kt-menu-link border border-transparent items-center grow kt-menu-item-active:bg-accent/60 dark:menu-item-active:border-border kt-menu-item-active:rounded-lg hover:bg-accent/60 hover:rounded-lg gap-[5px] ps-[10px] pe-[10px] py-[8px]" href="html/demo1/account/dashboard/settings-modal.html" tabindex="0">
              <span class="kt-menu-bullet flex w-[6px] -start-[3px] rtl:start-0 relative before:absolute before:top-0 before:size-[6px] before:rounded-full rtl:before:translate-x-1/2 before:-translate-y-1/2 kt-menu-item-active:before:bg-primary kt-menu-item-hover:before:bg-primary">
              </span>
              <span class="kt-menu-title text-2sm font-normal text-foreground kt-menu-item-active:text-primary kt-menu-item-active:font-semibold kt-menu-link-hover:!text-primary">
@@ -1394,11 +1394,11 @@ License: https://keenthemes.com/metronic/tailwind/docs/getting-started/license
         </div>
         <div class="kt-menu-accordion gap-1 ps-[10px] relative before:absolute before:start-[20px] before:top-0 before:bottom-0 before:border-s before:border-border">
          <div class="kt-menu-item">
-          <a class="kt-menu-link border border-transparent items-center grow kt-menu-item-active:bg-accent/60 dark:menu-item-active:border-border kt-menu-item-active:rounded-lg hover:bg-accent/60 hover:rounded-lg gap-[14px] ps-[10px] pe-[10px] py-[8px]" href="html/demo1/store-client/home.html" tabindex="0">
+          <a class="kt-menu-link border border-transparent items-center grow kt-menu-item-active:bg-accent/60 dark:menu-item-active:border-border kt-menu-item-active:rounded-lg hover:bg-accent/60 hover:rounded-lg gap-[14px] ps-[10px] pe-[10px] py-[8px]" href="html/demo1/store-client/dashboard.html" tabindex="0">
            <span class="kt-menu-bullet flex w-[6px] -start-[3px] rtl:start-0 relative before:absolute before:top-0 before:size-[6px] before:rounded-full rtl:before:translate-x-1/2 before:-translate-y-1/2 kt-menu-item-active:before:bg-primary kt-menu-item-hover:before:bg-primary">
            </span>
            <span class="kt-menu-title text-2sm font-normal text-foreground kt-menu-item-active:text-primary kt-menu-item-active:font-semibold kt-menu-link-hover:!text-primary">
-            Home
+            Dashboard
            </span>
           </a>
          </div>
@@ -1629,7 +1629,7 @@ License: https://keenthemes.com/metronic/tailwind/docs/getting-started/license
           <div class="kt-menu-item active">
            <a class="kt-menu-link text-nowrap text-sm text-foreground font-medium kt-menu-item-hover:text-primary kt-menu-item-active:text-mono kt-menu-item-active:font-medium" href="html/demo1.html">
             <span class="kt-menu-title text-nowrap">
-             Home
+             Dashboard
             </span>
            </a>
           </div>
@@ -2142,53 +2142,53 @@ License: https://keenthemes.com/metronic/tailwind/docs/getting-started/license
              <div class="grid lg:grid-cols-5 gap-5">
               <div class="flex flex-col">
                <h3 class="text-sm text-foreground font-semibold leading-none ps-2.5 mb-2 lg:mb-5">
-                Account Home
+                Account Dashboard
                </h3>
                <div class="kt-menu kt-menu-default kt-menu-fit flex-col">
                 <div class="kt-menu-item">
-                 <a class="kt-menu-link" href="html/demo1/account/home/get-started.html" tabindex="0">
+                 <a class="kt-menu-link" href="html/demo1/account/dashboard/get-started.html" tabindex="0">
                   <span class="kt-menu-title grow-0">
                    Get Started
                   </span>
                  </a>
                 </div>
                 <div class="kt-menu-item">
-                 <a class="kt-menu-link" href="html/demo1/account/home/user-profile.html" tabindex="0">
+                 <a class="kt-menu-link" href="html/demo1/account/dashboard/user-profile.html" tabindex="0">
                   <span class="kt-menu-title grow-0">
                    User Profile
                   </span>
                  </a>
                 </div>
                 <div class="kt-menu-item">
-                 <a class="kt-menu-link" href="html/demo1/account/home/company-profile.html" tabindex="0">
+                 <a class="kt-menu-link" href="html/demo1/account/dashboard/company-profile.html" tabindex="0">
                   <span class="kt-menu-title grow-0">
                    Company Profile
                   </span>
                  </a>
                 </div>
                 <div class="kt-menu-item">
-                 <a class="kt-menu-link" href="html/demo1/account/home/settings-sidebar.html" tabindex="0">
+                 <a class="kt-menu-link" href="html/demo1/account/dashboard/settings-sidebar.html" tabindex="0">
                   <span class="kt-menu-title grow-0">
                    With Sidebar
                   </span>
                  </a>
                 </div>
                 <div class="kt-menu-item">
-                 <a class="kt-menu-link" href="html/demo1/account/home/settings-enterprise.html" tabindex="0">
+                 <a class="kt-menu-link" href="html/demo1/account/dashboard/settings-enterprise.html" tabindex="0">
                   <span class="kt-menu-title grow-0">
                    Enterprise
                   </span>
                  </a>
                 </div>
                 <div class="kt-menu-item">
-                 <a class="kt-menu-link" href="html/demo1/account/home/settings-plain.html" tabindex="0">
+                 <a class="kt-menu-link" href="html/demo1/account/dashboard/settings-plain.html" tabindex="0">
                   <span class="kt-menu-title grow-0">
                    Plain
                   </span>
                  </a>
                 </div>
                 <div class="kt-menu-item">
-                 <a class="kt-menu-link" href="html/demo1/account/home/settings-modal.html" tabindex="0">
+                 <a class="kt-menu-link" href="html/demo1/account/dashboard/settings-modal.html" tabindex="0">
                   <span class="kt-menu-title grow-0">
                    Modal
                   </span>
@@ -2692,13 +2692,13 @@ License: https://keenthemes.com/metronic/tailwind/docs/getting-started/license
               <div class="grid lg:grid-cols-2 lg:gap-5">
                <div class="flex flex-col gap-0.5">
                 <div class="kt-menu-item">
-                 <a class="kt-menu-link" href="html/demo1/store-client/home.html" tabindex="0">
+                 <a class="kt-menu-link" href="html/demo1/store-client/dashboard.html" tabindex="0">
                   <span class="kt-menu-icon">
                    <i class="ki-filled ki-home">
                    </i>
                   </span>
                   <span class="kt-menu-title grow-0">
-                   Home
+                   Dashboard
                   </span>
                  </a>
                 </div>
@@ -3277,7 +3277,7 @@ License: https://keenthemes.com/metronic/tailwind/docs/getting-started/license
              </div>
              <div class="kt-menu-dropdown kt-menu-default w-full max-w-[175px]">
               <div class="kt-menu-item">
-               <a class="kt-menu-link" href="html/demo1/account/home/settings-sidebar.html">
+               <a class="kt-menu-link" href="html/demo1/account/dashboard/settings-sidebar.html">
                 <span class="kt-menu-icon">
                  <i class="ki-filled ki-sms">
                  </i>
@@ -3288,7 +3288,7 @@ License: https://keenthemes.com/metronic/tailwind/docs/getting-started/license
                </a>
               </div>
               <div class="kt-menu-item">
-               <a class="kt-menu-link" href="html/demo1/account/home/settings-sidebar.html">
+               <a class="kt-menu-link" href="html/demo1/account/dashboard/settings-sidebar.html">
                 <span class="kt-menu-icon">
                  <i class="ki-filled ki-message-notify">
                  </i>
@@ -3299,7 +3299,7 @@ License: https://keenthemes.com/metronic/tailwind/docs/getting-started/license
                </a>
               </div>
               <div class="kt-menu-item">
-               <a class="kt-menu-link" href="html/demo1/account/home/settings-sidebar.html">
+               <a class="kt-menu-link" href="html/demo1/account/dashboard/settings-sidebar.html">
                 <span class="kt-menu-icon">
                  <i class="ki-filled ki-notification-status">
                  </i>
@@ -4951,7 +4951,7 @@ License: https://keenthemes.com/metronic/tailwind/docs/getting-started/license
             <span class="text-sm text-foreground font-semibold leading-none">
              Cody Fisher
             </span>
-            <a class="text-xs text-secondary-foreground hover:text-primary font-medium leading-none" href="html/demo1/account/home/get-started.html">
+            <a class="text-xs text-secondary-foreground hover:text-primary font-medium leading-none" href="html/demo1/account/dashboard/get-started.html">
              c.fisher@gmail.com
             </a>
            </div>
@@ -4973,7 +4973,7 @@ License: https://keenthemes.com/metronic/tailwind/docs/getting-started/license
            </a>
           </li>
           <li>
-           <a class="kt-dropdown-menu-link" href="html/demo1/account/home/user-profile.html">
+           <a class="kt-dropdown-menu-link" href="html/demo1/account/dashboard/user-profile.html">
             <i class="ki-filled ki-profile-circle">
             </i>
             My Profile
@@ -4992,14 +4992,14 @@ License: https://keenthemes.com/metronic/tailwind/docs/getting-started/license
            <div class="kt-dropdown-menu w-[220px]" data-kt-dropdown-menu="true">
             <ul class="kt-dropdown-menu-sub">
              <li>
-              <a class="kt-dropdown-menu-link" href="html/demo1/account/home/get-started.html">
+              <a class="kt-dropdown-menu-link" href="html/demo1/account/dashboard/get-started.html">
                <i class="ki-filled ki-coffee">
                </i>
                Get Started
               </a>
              </li>
              <li>
-              <a class="kt-dropdown-menu-link" href="html/demo1/account/home/user-profile.html">
+              <a class="kt-dropdown-menu-link" href="html/demo1/account/dashboard/user-profile.html">
                <i class="ki-filled ki-some-files">
                </i>
                My Profile
@@ -5297,7 +5297,7 @@ License: https://keenthemes.com/metronic/tailwind/docs/getting-started/license
            </div>
           </div>
           <div class="kt-card-footer justify-center">
-           <a class="kt-link kt-link-underlined kt-link-dashed" href="html/demo1/account/home/get-started.html">
+           <a class="kt-link kt-link-underlined kt-link-dashed" href="html/demo1/account/dashboard/get-started.html">
             Get Started
            </a>
           </div>
@@ -5358,7 +5358,7 @@ License: https://keenthemes.com/metronic/tailwind/docs/getting-started/license
                </div>
                <div class="kt-menu-dropdown kt-menu-default w-full max-w-[175px]">
                 <div class="kt-menu-item">
-                 <a class="kt-menu-link" href="html/demo1/account/home/settings-sidebar.html">
+                 <a class="kt-menu-link" href="html/demo1/account/dashboard/settings-sidebar.html">
                   <span class="kt-menu-icon">
                    <i class="ki-filled ki-sms">
                    </i>
@@ -5369,7 +5369,7 @@ License: https://keenthemes.com/metronic/tailwind/docs/getting-started/license
                  </a>
                 </div>
                 <div class="kt-menu-item">
-                 <a class="kt-menu-link" href="html/demo1/account/home/settings-sidebar.html">
+                 <a class="kt-menu-link" href="html/demo1/account/dashboard/settings-sidebar.html">
                   <span class="kt-menu-icon">
                    <i class="ki-filled ki-message-notify">
                    </i>
@@ -5380,7 +5380,7 @@ License: https://keenthemes.com/metronic/tailwind/docs/getting-started/license
                  </a>
                 </div>
                 <div class="kt-menu-item">
-                 <a class="kt-menu-link" href="html/demo1/account/home/settings-sidebar.html">
+                 <a class="kt-menu-link" href="html/demo1/account/dashboard/settings-sidebar.html">
                   <span class="kt-menu-icon">
                    <i class="ki-filled ki-notification-status">
                    </i>
@@ -5406,7 +5406,7 @@ License: https://keenthemes.com/metronic/tailwind/docs/getting-started/license
               <div class="kt-menu-separator">
               </div>
               <div class="kt-menu-item">
-               <a class="kt-menu-link" href="html/demo1/account/home/settings-enterprise.html">
+               <a class="kt-menu-link" href="html/demo1/account/dashboard/settings-enterprise.html">
                 <span class="kt-menu-icon">
                  <i class="ki-filled ki-setting-3">
                  </i>
@@ -6807,7 +6807,7 @@ License: https://keenthemes.com/metronic/tailwind/docs/getting-started/license
           </div>
           <div class="kt-menu-dropdown kt-menu-default w-full max-w-[175px]">
            <div class="kt-menu-item">
-            <a class="kt-menu-link" href="html/demo1/account/home/settings-sidebar.html">
+            <a class="kt-menu-link" href="html/demo1/account/dashboard/settings-sidebar.html">
              <span class="kt-menu-icon">
               <i class="ki-filled ki-sms">
               </i>
@@ -6818,7 +6818,7 @@ License: https://keenthemes.com/metronic/tailwind/docs/getting-started/license
             </a>
            </div>
            <div class="kt-menu-item">
-            <a class="kt-menu-link" href="html/demo1/account/home/settings-sidebar.html">
+            <a class="kt-menu-link" href="html/demo1/account/dashboard/settings-sidebar.html">
              <span class="kt-menu-icon">
               <i class="ki-filled ki-message-notify">
               </i>
@@ -6829,7 +6829,7 @@ License: https://keenthemes.com/metronic/tailwind/docs/getting-started/license
             </a>
            </div>
            <div class="kt-menu-item">
-            <a class="kt-menu-link" href="html/demo1/account/home/settings-sidebar.html">
+            <a class="kt-menu-link" href="html/demo1/account/dashboard/settings-sidebar.html">
              <span class="kt-menu-icon">
               <i class="ki-filled ki-notification-status">
               </i>
